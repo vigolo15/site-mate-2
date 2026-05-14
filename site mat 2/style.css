@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+:root {
+    --cor-de-fundo: #1E1E1E;
+    --verde: #6fff57;
+    --branco: #FFFFFF;
+    --botao-ativo: #3A3753;
+    --botao-inativo: rgba(58, 55, 94, 0.5);
+    --texto-de-fundo: rgba(58, 55, 94, 0.3);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--cor-de-fundo);
+    color: var(--branco);
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.conteudo-principal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 600px; /* Reduzi para focar no centro como um app */
+    width: 100%;
+    padding: 20px;
+}
+
+.titulo-principal {
+    text-align: left;
+    width: 100%;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.titulo-principal span {
+    color: var(--verde);
+}
+
+.botoes {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.botao {
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--botao-inativo);
+    color: var(--branco);
+    display: flex;
+    justify-content: center;
+    padding: 1.5em; /* Aumentado para melhor toque */
+    font-size: 18px;
+    align-items: center;
+    width: 100%;
+    border: none;
+    border-bottom: 4px solid var(--cor-de-fundo); /* Cria separação entre eles */
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Estado de hover para interatividade */
+.botao:hover {
+    background-color: var(--botao-ativo);
+}
+
+/* Classe para o botão que estiver selecionado */
+.botao.ativo {
+    background-color: var(--botao-ativo);
+}
+
+/* Arredondamento do topo */
+.botao:first-child {
+    border-radius: 20px 20px 0 0;
+}
+
+/* Arredondamento da base para o último botão */
+.botao:last-child {
+    border-radius: 0 0 20px 20px;
+    border-bottom: none;
+}
